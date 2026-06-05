@@ -8,14 +8,17 @@ Instagram research and experimentation toolkit built around `instagrapi`.
 
 ```text
 Insta_cli/
-├── latest_releases/
-│   ├── main.py
-│   └── mass.py
-├── main_versions/
-├── mass_versions/
-├── issues/
-├── logs/
-└── notes/
+├── main.py                  # latest Main CLI entry point
+├── mass.py                  # latest Mass CLI entry point
+├── README.md
+├── CHANGELOG.md
+├── main_versions/           # archived Main CLI versions
+├── mass_versions/           # archived Mass CLI versions
+├── issues/                  # issue drafts and investigation notes
+├── notes/                   # project notes and benchmark summaries
+├── sessions/                # generated locally, ignored by Git
+├── logs/                    # generated locally, ignored by Git
+└── mass_logs/               # generated locally, ignored by Git
 ```
 
 ## Components
