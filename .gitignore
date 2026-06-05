@@ -1,0 +1,19 @@
+# Runtime data
+**/sessions/
+**/logs/
+**/mass_logs/
+
+# json
+**/*.json
+
+# Python
+**/__pycache__/
+**/*.pyc
+
+# Environment
+.env
+.env.*
+
+# OS junk
+.DS_Store
+Thumbs.db
